@@ -13,7 +13,7 @@ I'm a Computer Science graduate from Mansoura University. Over the past year I'v
 | [NASA C-MAPSS RUL Prediction](https://github.com/Mohameddidah/NASA-CMAPSS-RUL-Prediction) | End-to-end predictive maintenance: estimating the remaining useful life of turbofan engines with LSTM, SQL Server and Power BI |
 | [E-commerce Sales Analytics](https://github.com/Mohameddidah/ecommerce-sales-analytics) | Sales analysis of an e-commerce dataset |
 | [Excel Data Analysis Dashboard](https://github.com/Mohameddidah/Excel-data-analysis-dashboard) | Data analysis and an interactive dashboard built in Excel |
-| [DEPI Team Project](https://github.com/Mohameddidah/DEPI-ONL5-Team-1) | Team project from the DEPI data analysis program |
+| [DEPI Team Project: Data Analysis Professional Track](https://github.com/hosammahmoh-star/Team-1-Data-Analysis-Professional-Track) | Team project from the DEPI data analysis program. |
 
 ## Skills
 
@@ -42,6 +42,5 @@ I'm a Computer Science graduate from Mansoura University. Over the past year I'v
 
 [LinkedIn](https://www.linkedin.com/in/mohamed-didah-296015217/) · [Kaggle](https://www.kaggle.com/mohameddidah) · [Portfolio](https://www.portofly.com/en/mohamed-didah) · [mohameddidah772@gmail.com](mailto:mohameddidah772@gmail.com)
 
-![snake](https://raw.githubusercontent.com/Mohameddidah/Mohameddidah/output/github-snake-dark.svg)
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer)
